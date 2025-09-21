@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Stainless Steel Bottle",
+    "weight": "350g",
+    "usage_duration": "5 years",
+    "temperature_suitable": "hot and cold",
+    "image": "https://images.unsplash.com/photo-1586201375761-83865001f43b"
+  },
+  {
+    "id": 2,
+    "name": "Plastic Bottle",
+    "weight": "150g",
+    "usage_duration": "1-2 years",
+    "temperature_suitable": "cold only",
+    "image": "https://images.unsplash.com/photo-1600180758895-00eabf29db6b"
+  },
+  {
+    "id": 3,
+    "name": "Glass Bottle",
+    "weight": "500g",
+    "usage_duration": "3-4 years",
+    "temperature_suitable": "hot and cold",
+    "image": "https://images.unsplash.com/photo-1580910051071-6a4c9b59df3f"
+  },
+  {
+    "id": 4,
+    "name": "Aluminum Bottle",
+    "weight": "300g",
+    "usage_duration": "4 years",
+    "temperature_suitable": "cold only",
+    "image": "https://images.unsplash.com/photo-1601050694495-b1aaf8aebb9c"
+  },
+  {
+    "id": 5,
+    "name": "Collapsible Silicone Bottle",
+    "weight": "200g",
+    "usage_duration": "2-3 years",
+    "temperature_suitable": "cold only",
+    "image": "https://images.unsplash.com/photo-1590080876703-4f5c8d6f22f0"
+  }
+]
